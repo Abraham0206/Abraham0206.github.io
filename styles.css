@@ -22,3 +22,15 @@
 .cac-poster{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);border-bottom:0;padding-bottom:8px}.cac-poster h4{font:500 25px/1.25 Georgia,serif;margin-bottom:17px}.cac-project .conference-copy .eyebrow{font-size:9px}.cac-project .conference-copy p:not(.eyebrow){font-size:13px}@media(max-width:1000px){.cac-poster h4 br{display:none}}
 
 .award-proof{margin-top:12px}.award-proof summary{color:var(--red);font-size:11px}.certificate-link{display:block;padding:4px 0 12px}.certificate-link img{display:block;width:100%;height:auto;border:1px solid var(--line)}.honor>div{min-width:0}.honor p strong{color:var(--red);font-size:11px}
+
+.logistics-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 39%;
+  gap: 24px;
+  align-items: center;
+}
+.logistics-layout .photo-link { border: 1px solid var(--line); }
+@media (max-width: 1020px) {
+  .logistics-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .logistics-layout .photo-link { max-width: 520px; }
+}
